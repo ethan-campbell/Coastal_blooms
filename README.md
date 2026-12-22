@@ -2,14 +2,14 @@
 
 # Antarctic coastal blooms analysis code
 
-**This repository contains the analysis code for Ha et al., "Intensification of Antarctic coastal phytoplankton blooms mediated by a lengthening ice-free season", submitted.**
+**This repository contains the analysis code for Ha et al., "Intensification of Antarctic coastal phytoplankton blooms mediated by a lengthening ice-free season", in revision.**
 
 Please contact me at [ethancc@uw.edu](mailto:ethancc@uw.edu) if you have any questions regarding this code, which was authored together with Rachel Ha.
 
 ## Attribution
 If using the code and/or model data in an academic publication, we encourage you to provide the following citations, as appropriate:
-* **Manuscript (pending)**: Ha, R.Y., Campbell, E.C., Young, J.N. (submitted). Intensification of Antarctic coastal phytoplankton blooms mediated by a lengthening ice-free season.
-* **Code archive**: Campbell, E.C., Ha, R.Y. (2026, August 31). Analysis code for "Intensification of Antarctic coastal phytoplankton blooms mediated by a lengthening ice-free season", v1.0.0. Zenodo. doi:[10.5281/zenodo.22216048](https://doi.org/10.5281/zenodo.22216048)
+* **Manuscript (pending)**: Ha, R.Y., Campbell, E.C., Young, J.N. (in revision). Intensification of Antarctic coastal phytoplankton blooms mediated by a lengthening ice-free season.
+* **Code archive**: Campbell, E.C., Ha, R.Y. (2026, December 22). Analysis code for "Intensification of Antarctic coastal phytoplankton blooms mediated by a lengthening ice-free season", v1.1.0. Zenodo. doi:[10.5281/zenodo.22216048](https://doi.org/10.5281/zenodo.22216048)
 
 This code is freely available for reuse as described in the MIT license included in the repository.
 
